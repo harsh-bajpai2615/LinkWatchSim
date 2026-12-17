@@ -1,0 +1,20 @@
+{
+ "Gradual: teams walk apart, 5 m to 260 m": {
+  "state_changes": 19,
+  "single_threshold_alarm_changes": 37,
+  "first_degraded_s": 30.0,
+  "first_lost_s": 88.5
+ },
+ "Sudden: link blocked behind a wall at 60 s": {
+  "state_changes": 4,
+  "single_threshold_alarm_changes": 14,
+  "first_degraded_s": 61.0,
+  "first_lost_s": 62.5
+ },
+ "Intermittent: interference bursts": {
+  "state_changes": 15,
+  "single_threshold_alarm_changes": 44,
+  "first_degraded_s": 21.0,
+  "first_lost_s": 22.5
+ }
+}
